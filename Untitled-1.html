@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Fácil - Agendamento Online</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Consulta Fácil</h1>
+        <nav>
+            <ul>
+                <li><a href="#medicos">Médicos</a></li>
+                <li><a href="#agendar">Agendar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Imagem -->
+    <section>
+        <img src="caminho/para/imagem.jpg" alt="Imagem de consulta médica">
+    </section>
+
+    <!-- Introdução -->
+    <section>
+        <h2>Marque sua consulta</h2>
+        <p>Procure qual tipo de especialista você deseja:</p>
+
+        <ul>
+            <li>Psicólogo</li>
+            <li>Pediatra</li>
+            <li>Cardiologista</li>
+        </ul>
+    </section>
+
+    <!-- Médicos -->
+    <section id="medicos">
+        <h2>Nossos Médicos</h2>
+
+        <div class="lista-medicos">
+            <div class="medico-card">
+                <h3>Dr. João Silva</h3>
+                <p>Cardiologista</p>
+            </div>
+
+            <div class="medico-card">
+                <h3>Dra. Maria Souza</h3>
+                <p>Pediatra</p>
+            </div>
+
+            <div class="medico-card">
+                <h3>Dra. Ana Lima</h3>
+                <p>Psicóloga</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section id="agendar">
+        <h2>Agendar Consulta</h2>
+
+        <form>
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome"><br><br>
+
+            <label for="especialidade">Especialidade:</label><br>
+            <select id="especialidade" name="especialidade">
+                <option>Psicólogo</option>
+                <option>Pediatra</option>
+                <option>Cardiologista</option>
+            </select><br><br>
+
+            <label for="data">Data:</label><br>
+            <input type="date" id="data" name="data"><br><br>
+
+            <button type="submit">Agendar</button>
+        </form>
+    </section>
+
+</body>
+</html>
